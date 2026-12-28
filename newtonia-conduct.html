@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Player Conduct — Newtonia</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f7f5f0;
+      --ink: #1a1814;
+      --muted: #6b6760;
+      --accent: #c8562a;
+      --rule: #ddd9d0;
+      --max: 680px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 300;
+      font-size: 17px;
+      line-height: 1.75;
+      padding: 0 24px;
+    }
+
+    header {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 72px 0 48px;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .wordmark {
+      font-family: 'DM Serif Display', serif;
+      font-size: 13px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 32px;
+    }
+
+    h1 {
+      font-family: 'DM Serif Display', serif;
+      font-size: clamp(2.2rem, 5vw, 3.2rem);
+      font-weight: 400;
+      line-height: 1.15;
+      letter-spacing: -0.01em;
+    }
+
+    h1 em {
+      font-style: italic;
+      color: var(--accent);
+    }
+
+    .meta {
+      margin-top: 20px;
+      font-size: 14px;
+      color: var(--muted);
+      letter-spacing: 0.03em;
+    }
+
+    main {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 56px 0 96px;
+    }
+
+    .intro {
+      font-size: 18px;
+      line-height: 1.7;
+      color: var(--muted);
+      padding-bottom: 40px;
+      border-bottom: 1px solid var(--rule);
+      margin-bottom: 48px;
+    }
+
+    section {
+      margin-bottom: 48px;
+    }
+
+    h2 {
+      font-family: 'DM Serif Display', serif;
+      font-size: 1.35rem;
+      font-weight: 400;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+    }
+
+    h2::before {
+      content: attr(data-n);
+      font-family: 'DM Sans', sans-serif;
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      color: var(--accent);
+      text-transform: uppercase;
+      flex-shrink: 0;
+    }
+
+    p + p { margin-top: 14px; }
+
+    ul {
+      margin: 12px 0 0 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    ul li {
+      padding: 6px 0 6px 20px;
+      position: relative;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    ul li:first-child { border-top: 1px solid var(--rule); }
+
+    ul li::before {
+      content: '—';
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+      font-size: 13px;
+    }
+
+    a {
+      color: var(--ink);
+      text-decoration-color: var(--accent);
+      text-underline-offset: 3px;
+    }
+
+    a:hover { color: var(--accent); }
+
+    footer {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 32px 0 64px;
+      border-top: 1px solid var(--rule);
+      font-size: 13px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="wordmark">Newtonia</div>
+    <h1>Player <em>Conduct</em></h1>
+    <p class="meta">Last updated: December 28, 2026</p>
+  </header>
+
+  <main>
+
+    <p class="intro">
+      Newtonia is played online by people on many devices. Rooms are small, there is no chat, and all that other players see about you is your name and the platform you play on. This page says what we expect, and what happens when a name or a player breaks it.
+    </p>
+
+    <section>
+      <h2 data-n="01">Your Name</h2>
+      <p>Newtonia does not ask you for a name. It uses the name of the account you play on (your Xbox gamertag, Steam name, Game Center name or Play Games name). That name is shown beside your scores on the leaderboard and, when it is available, to the players in your room.</p>
+      <p>When no name is available in a room, or you play without one of these accounts, other players see you by your seat number, as PLAYER 2 for example. Scores are posted to the leaderboard only from one of these accounts.</p>
+      <p>A name shown in Newtonia must not:</p>
+      <ul>
+        <li>attack or demean people for who they are, or use slurs</li>
+        <li>harass, threaten or bully anyone</li>
+        <li>be sexually explicit</li>
+        <li>pretend to be another player, the developer or a platform's staff</li>
+        <li>give out anyone's personal details</li>
+        <li>advertise, or promote anything illegal</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2 data-n="02">How You Play</h2>
+      <ul>
+        <li>Play fair. Scores and replays made with modified game files, or by any means other than playing, are removed.</li>
+        <li>Do not disrupt other people's rooms, for example by joining again and again after being removed.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2 data-n="03">What We Do</h2>
+      <ul>
+        <li>Names are checked by a text filter on platforms that require one. A name that does not pass is not shown. In a room that player appears by seat number instead (PLAYER 2, for example), and on the leaderboard as PLAYER.</li>
+        <li>The host of a room can remove a player, ban them from that room, or allow only players with a verified account.</li>
+        <li>We remove leaderboard scores and replays that break these rules.</li>
+        <li>Your name itself belongs to your platform account. To report a name or a player, use that platform's own report option where there is one. On Xbox, for another Xbox player, choose View Profile in the players list or on the leaderboard when it is offered, and then Report. Where there is no such option, or to report a leaderboard entry, write to the address below.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2 data-n="04">Changes to These Rules</h2>
+      <p>We may update these rules from time to time. Changes will be posted on this page with an updated date.</p>
+    </section>
+
+    <section>
+      <h2 data-n="05">Contact Us</h2>
+      <p>To report something on the leaderboard, or to ask about a removed score, please reach out to us at <a href="mailto:admin@metonymous.com">admin@metonymous.com</a>.</p>
+      <p>What Newtonia stores about players is described in our <a href="newtonia-privacy-policy.html">privacy policy</a>.</p>
+    </section>
+
+  </main>
+
+  <footer>
+    <span>© 2026 Newtonia · Metonymous</span>
+    <span><a href="mailto:admin@metonymous.com">admin@metonymous.com</a></span>
+  </footer>
+
+</body>
+</html>
